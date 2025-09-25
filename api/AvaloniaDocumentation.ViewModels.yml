@@ -1,0 +1,53 @@
+### YamlMime:ManagedReference
+items:
+- uid: AvaloniaDocumentation.ViewModels
+  commentId: N:AvaloniaDocumentation.ViewModels
+  id: AvaloniaDocumentation.ViewModels
+  children:
+  - AvaloniaDocumentation.ViewModels.MainViewModel
+  - AvaloniaDocumentation.ViewModels.ViewModelBase
+  langs:
+  - csharp
+  - vb
+  name: AvaloniaDocumentation.ViewModels
+  nameWithType: AvaloniaDocumentation.ViewModels
+  fullName: AvaloniaDocumentation.ViewModels
+  type: Namespace
+  assemblies:
+  - AvaloniaDocumentation
+references:
+- uid: AvaloniaDocumentation.ViewModels.MainViewModel
+  commentId: T:AvaloniaDocumentation.ViewModels.MainViewModel
+  href: AvaloniaDocumentation.ViewModels.MainViewModel.html
+  name: MainViewModel
+  nameWithType: MainViewModel
+  fullName: AvaloniaDocumentation.ViewModels.MainViewModel
+- uid: AvaloniaDocumentation.ViewModels.ViewModelBase
+  commentId: T:AvaloniaDocumentation.ViewModels.ViewModelBase
+  parent: AvaloniaDocumentation.ViewModels
+  href: AvaloniaDocumentation.ViewModels.ViewModelBase.html
+  name: ViewModelBase
+  nameWithType: ViewModelBase
+  fullName: AvaloniaDocumentation.ViewModels.ViewModelBase
+- uid: AvaloniaDocumentation.ViewModels
+  commentId: N:AvaloniaDocumentation.ViewModels
+  href: AvaloniaDocumentation.html
+  name: AvaloniaDocumentation.ViewModels
+  nameWithType: AvaloniaDocumentation.ViewModels
+  fullName: AvaloniaDocumentation.ViewModels
+  spec.csharp:
+  - uid: AvaloniaDocumentation
+    name: AvaloniaDocumentation
+    href: AvaloniaDocumentation.html
+  - name: .
+  - uid: AvaloniaDocumentation.ViewModels
+    name: ViewModels
+    href: AvaloniaDocumentation.ViewModels.html
+  spec.vb:
+  - uid: AvaloniaDocumentation
+    name: AvaloniaDocumentation
+    href: AvaloniaDocumentation.html
+  - name: .
+  - uid: AvaloniaDocumentation.ViewModels
+    name: ViewModels
+    href: AvaloniaDocumentation.ViewModels.html

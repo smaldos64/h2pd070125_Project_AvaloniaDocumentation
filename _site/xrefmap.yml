@@ -1,0 +1,216 @@
+### YamlMime:XRefMap
+sorted: true
+references:
+- uid: AvaloniaDocumentation
+  name: AvaloniaDocumentation
+  href: api/AvaloniaDocumentation.html
+  commentId: N:AvaloniaDocumentation
+  fullName: AvaloniaDocumentation
+  nameWithType: AvaloniaDocumentation
+- uid: AvaloniaDocumentation.App
+  name: App
+  href: api/AvaloniaDocumentation.App.html
+  commentId: T:AvaloniaDocumentation.App
+  fullName: AvaloniaDocumentation.App
+  nameWithType: App
+- uid: AvaloniaDocumentation.App.Initialize
+  name: Initialize()
+  href: api/AvaloniaDocumentation.App.html#AvaloniaDocumentation_App_Initialize
+  commentId: M:AvaloniaDocumentation.App.Initialize
+  fullName: AvaloniaDocumentation.App.Initialize()
+  nameWithType: App.Initialize()
+- uid: AvaloniaDocumentation.App.Initialize*
+  name: Initialize
+  href: api/AvaloniaDocumentation.App.html#AvaloniaDocumentation_App_Initialize_
+  commentId: Overload:AvaloniaDocumentation.App.Initialize
+  isSpec: "True"
+  fullName: AvaloniaDocumentation.App.Initialize
+  nameWithType: App.Initialize
+- uid: AvaloniaDocumentation.App.OnFrameworkInitializationCompleted
+  name: OnFrameworkInitializationCompleted()
+  href: api/AvaloniaDocumentation.App.html#AvaloniaDocumentation_App_OnFrameworkInitializationCompleted
+  commentId: M:AvaloniaDocumentation.App.OnFrameworkInitializationCompleted
+  fullName: AvaloniaDocumentation.App.OnFrameworkInitializationCompleted()
+  nameWithType: App.OnFrameworkInitializationCompleted()
+- uid: AvaloniaDocumentation.App.OnFrameworkInitializationCompleted*
+  name: OnFrameworkInitializationCompleted
+  href: api/AvaloniaDocumentation.App.html#AvaloniaDocumentation_App_OnFrameworkInitializationCompleted_
+  commentId: Overload:AvaloniaDocumentation.App.OnFrameworkInitializationCompleted
+  isSpec: "True"
+  fullName: AvaloniaDocumentation.App.OnFrameworkInitializationCompleted
+  nameWithType: App.OnFrameworkInitializationCompleted
+- uid: AvaloniaDocumentation.Desktop.TestDocumentationClasses1
+  name: AvaloniaDocumentation.Desktop.TestDocumentationClasses1
+  href: api/AvaloniaDocumentation.Desktop.TestDocumentationClasses1.html
+  commentId: N:AvaloniaDocumentation.Desktop.TestDocumentationClasses1
+  fullName: AvaloniaDocumentation.Desktop.TestDocumentationClasses1
+  nameWithType: AvaloniaDocumentation.Desktop.TestDocumentationClasses1
+- uid: AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1
+  name: TestClass1
+  href: api/AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.html
+  commentId: T:AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1
+  fullName: AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1
+  nameWithType: TestClass1
+- uid: AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.SubtractNumbers(System.Int32,System.Int32)
+  name: SubtractNumbers(int, int)
+  href: api/AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.html#AvaloniaDocumentation_Desktop_TestDocumentationClasses1_TestClass1_SubtractNumbers_System_Int32_System_Int32_
+  commentId: M:AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.SubtractNumbers(System.Int32,System.Int32)
+  name.vb: SubtractNumbers(Integer, Integer)
+  fullName: AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.SubtractNumbers(int, int)
+  fullName.vb: AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.SubtractNumbers(Integer, Integer)
+  nameWithType: TestClass1.SubtractNumbers(int, int)
+  nameWithType.vb: TestClass1.SubtractNumbers(Integer, Integer)
+- uid: AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.SubtractNumbers*
+  name: SubtractNumbers
+  href: api/AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.html#AvaloniaDocumentation_Desktop_TestDocumentationClasses1_TestClass1_SubtractNumbers_
+  commentId: Overload:AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.SubtractNumbers
+  isSpec: "True"
+  fullName: AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.SubtractNumbers
+  nameWithType: TestClass1.SubtractNumbers
+- uid: AvaloniaDocumentation.TestDocumentationClasses
+  name: AvaloniaDocumentation.TestDocumentationClasses
+  href: api/AvaloniaDocumentation.TestDocumentationClasses.html
+  commentId: N:AvaloniaDocumentation.TestDocumentationClasses
+  fullName: AvaloniaDocumentation.TestDocumentationClasses
+  nameWithType: AvaloniaDocumentation.TestDocumentationClasses
+- uid: AvaloniaDocumentation.TestDocumentationClasses.TestClass
+  name: TestClass
+  href: api/AvaloniaDocumentation.TestDocumentationClasses.TestClass.html
+  commentId: T:AvaloniaDocumentation.TestDocumentationClasses.TestClass
+  fullName: AvaloniaDocumentation.TestDocumentationClasses.TestClass
+  nameWithType: TestClass
+- uid: AvaloniaDocumentation.TestDocumentationClasses.TestClass.AddNumbers(System.Int32,System.Int32)
+  name: AddNumbers(int, int)
+  href: api/AvaloniaDocumentation.TestDocumentationClasses.TestClass.html#AvaloniaDocumentation_TestDocumentationClasses_TestClass_AddNumbers_System_Int32_System_Int32_
+  commentId: M:AvaloniaDocumentation.TestDocumentationClasses.TestClass.AddNumbers(System.Int32,System.Int32)
+  name.vb: AddNumbers(Integer, Integer)
+  fullName: AvaloniaDocumentation.TestDocumentationClasses.TestClass.AddNumbers(int, int)
+  fullName.vb: AvaloniaDocumentation.TestDocumentationClasses.TestClass.AddNumbers(Integer, Integer)
+  nameWithType: TestClass.AddNumbers(int, int)
+  nameWithType.vb: TestClass.AddNumbers(Integer, Integer)
+- uid: AvaloniaDocumentation.TestDocumentationClasses.TestClass.AddNumbers*
+  name: AddNumbers
+  href: api/AvaloniaDocumentation.TestDocumentationClasses.TestClass.html#AvaloniaDocumentation_TestDocumentationClasses_TestClass_AddNumbers_
+  commentId: Overload:AvaloniaDocumentation.TestDocumentationClasses.TestClass.AddNumbers
+  isSpec: "True"
+  fullName: AvaloniaDocumentation.TestDocumentationClasses.TestClass.AddNumbers
+  nameWithType: TestClass.AddNumbers
+- uid: AvaloniaDocumentation.ViewModels
+  name: AvaloniaDocumentation.ViewModels
+  href: api/AvaloniaDocumentation.ViewModels.html
+  commentId: N:AvaloniaDocumentation.ViewModels
+  fullName: AvaloniaDocumentation.ViewModels
+  nameWithType: AvaloniaDocumentation.ViewModels
+- uid: AvaloniaDocumentation.ViewModels.MainViewModel
+  name: MainViewModel
+  href: api/AvaloniaDocumentation.ViewModels.MainViewModel.html
+  commentId: T:AvaloniaDocumentation.ViewModels.MainViewModel
+  fullName: AvaloniaDocumentation.ViewModels.MainViewModel
+  nameWithType: MainViewModel
+- uid: AvaloniaDocumentation.ViewModels.MainViewModel.Greeting
+  name: Greeting
+  href: api/AvaloniaDocumentation.ViewModels.MainViewModel.html#AvaloniaDocumentation_ViewModels_MainViewModel_Greeting
+  commentId: P:AvaloniaDocumentation.ViewModels.MainViewModel.Greeting
+  fullName: AvaloniaDocumentation.ViewModels.MainViewModel.Greeting
+  nameWithType: MainViewModel.Greeting
+- uid: AvaloniaDocumentation.ViewModels.MainViewModel.Greeting*
+  name: Greeting
+  href: api/AvaloniaDocumentation.ViewModels.MainViewModel.html#AvaloniaDocumentation_ViewModels_MainViewModel_Greeting_
+  commentId: Overload:AvaloniaDocumentation.ViewModels.MainViewModel.Greeting
+  isSpec: "True"
+  fullName: AvaloniaDocumentation.ViewModels.MainViewModel.Greeting
+  nameWithType: MainViewModel.Greeting
+- uid: AvaloniaDocumentation.ViewModels.ViewModelBase
+  name: ViewModelBase
+  href: api/AvaloniaDocumentation.ViewModels.ViewModelBase.html
+  commentId: T:AvaloniaDocumentation.ViewModels.ViewModelBase
+  fullName: AvaloniaDocumentation.ViewModels.ViewModelBase
+  nameWithType: ViewModelBase
+- uid: AvaloniaDocumentation.Views
+  name: AvaloniaDocumentation.Views
+  href: api/AvaloniaDocumentation.Views.html
+  commentId: N:AvaloniaDocumentation.Views
+  fullName: AvaloniaDocumentation.Views
+  nameWithType: AvaloniaDocumentation.Views
+- uid: AvaloniaDocumentation.Views.MainView
+  name: MainView
+  href: api/AvaloniaDocumentation.Views.MainView.html
+  commentId: T:AvaloniaDocumentation.Views.MainView
+  fullName: AvaloniaDocumentation.Views.MainView
+  nameWithType: MainView
+- uid: AvaloniaDocumentation.Views.MainView.#ctor
+  name: MainView()
+  href: api/AvaloniaDocumentation.Views.MainView.html#AvaloniaDocumentation_Views_MainView__ctor
+  commentId: M:AvaloniaDocumentation.Views.MainView.#ctor
+  name.vb: New()
+  fullName: AvaloniaDocumentation.Views.MainView.MainView()
+  fullName.vb: AvaloniaDocumentation.Views.MainView.New()
+  nameWithType: MainView.MainView()
+  nameWithType.vb: MainView.New()
+- uid: AvaloniaDocumentation.Views.MainView.#ctor*
+  name: MainView
+  href: api/AvaloniaDocumentation.Views.MainView.html#AvaloniaDocumentation_Views_MainView__ctor_
+  commentId: Overload:AvaloniaDocumentation.Views.MainView.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: AvaloniaDocumentation.Views.MainView.MainView
+  fullName.vb: AvaloniaDocumentation.Views.MainView.New
+  nameWithType: MainView.MainView
+  nameWithType.vb: MainView.New
+- uid: AvaloniaDocumentation.Views.MainView.InitializeComponent(System.Boolean)
+  name: InitializeComponent(bool)
+  href: api/AvaloniaDocumentation.Views.MainView.html#AvaloniaDocumentation_Views_MainView_InitializeComponent_System_Boolean_
+  commentId: M:AvaloniaDocumentation.Views.MainView.InitializeComponent(System.Boolean)
+  name.vb: InitializeComponent(Boolean)
+  fullName: AvaloniaDocumentation.Views.MainView.InitializeComponent(bool)
+  fullName.vb: AvaloniaDocumentation.Views.MainView.InitializeComponent(Boolean)
+  nameWithType: MainView.InitializeComponent(bool)
+  nameWithType.vb: MainView.InitializeComponent(Boolean)
+- uid: AvaloniaDocumentation.Views.MainView.InitializeComponent*
+  name: InitializeComponent
+  href: api/AvaloniaDocumentation.Views.MainView.html#AvaloniaDocumentation_Views_MainView_InitializeComponent_
+  commentId: Overload:AvaloniaDocumentation.Views.MainView.InitializeComponent
+  isSpec: "True"
+  fullName: AvaloniaDocumentation.Views.MainView.InitializeComponent
+  nameWithType: MainView.InitializeComponent
+- uid: AvaloniaDocumentation.Views.MainWindow
+  name: MainWindow
+  href: api/AvaloniaDocumentation.Views.MainWindow.html
+  commentId: T:AvaloniaDocumentation.Views.MainWindow
+  fullName: AvaloniaDocumentation.Views.MainWindow
+  nameWithType: MainWindow
+- uid: AvaloniaDocumentation.Views.MainWindow.#ctor
+  name: MainWindow()
+  href: api/AvaloniaDocumentation.Views.MainWindow.html#AvaloniaDocumentation_Views_MainWindow__ctor
+  commentId: M:AvaloniaDocumentation.Views.MainWindow.#ctor
+  name.vb: New()
+  fullName: AvaloniaDocumentation.Views.MainWindow.MainWindow()
+  fullName.vb: AvaloniaDocumentation.Views.MainWindow.New()
+  nameWithType: MainWindow.MainWindow()
+  nameWithType.vb: MainWindow.New()
+- uid: AvaloniaDocumentation.Views.MainWindow.#ctor*
+  name: MainWindow
+  href: api/AvaloniaDocumentation.Views.MainWindow.html#AvaloniaDocumentation_Views_MainWindow__ctor_
+  commentId: Overload:AvaloniaDocumentation.Views.MainWindow.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: AvaloniaDocumentation.Views.MainWindow.MainWindow
+  fullName.vb: AvaloniaDocumentation.Views.MainWindow.New
+  nameWithType: MainWindow.MainWindow
+  nameWithType.vb: MainWindow.New
+- uid: AvaloniaDocumentation.Views.MainWindow.InitializeComponent(System.Boolean,System.Boolean)
+  name: InitializeComponent(bool, bool)
+  href: api/AvaloniaDocumentation.Views.MainWindow.html#AvaloniaDocumentation_Views_MainWindow_InitializeComponent_System_Boolean_System_Boolean_
+  commentId: M:AvaloniaDocumentation.Views.MainWindow.InitializeComponent(System.Boolean,System.Boolean)
+  name.vb: InitializeComponent(Boolean, Boolean)
+  fullName: AvaloniaDocumentation.Views.MainWindow.InitializeComponent(bool, bool)
+  fullName.vb: AvaloniaDocumentation.Views.MainWindow.InitializeComponent(Boolean, Boolean)
+  nameWithType: MainWindow.InitializeComponent(bool, bool)
+  nameWithType.vb: MainWindow.InitializeComponent(Boolean, Boolean)
+- uid: AvaloniaDocumentation.Views.MainWindow.InitializeComponent*
+  name: InitializeComponent
+  href: api/AvaloniaDocumentation.Views.MainWindow.html#AvaloniaDocumentation_Views_MainWindow_InitializeComponent_
+  commentId: Overload:AvaloniaDocumentation.Views.MainWindow.InitializeComponent
+  isSpec: "True"
+  fullName: AvaloniaDocumentation.Views.MainWindow.InitializeComponent
+  nameWithType: MainWindow.InitializeComponent

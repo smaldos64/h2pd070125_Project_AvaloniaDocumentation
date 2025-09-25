@@ -1,0 +1,23 @@
+{
+  "AvaloniaDocumentation": "AvaloniaDocumentation.yml",
+  "AvaloniaDocumentation.App": "AvaloniaDocumentation.App.yml",
+  "AvaloniaDocumentation.App.Initialize": "AvaloniaDocumentation.App.yml",
+  "AvaloniaDocumentation.App.OnFrameworkInitializationCompleted": "AvaloniaDocumentation.App.yml",
+  "AvaloniaDocumentation.Desktop.TestDocumentationClasses1": "AvaloniaDocumentation.Desktop.TestDocumentationClasses1.yml",
+  "AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1": "AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.yml",
+  "AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.SubtractNumbers(System.Int32,System.Int32)": "AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.yml",
+  "AvaloniaDocumentation.TestDocumentationClasses": "AvaloniaDocumentation.TestDocumentationClasses.yml",
+  "AvaloniaDocumentation.TestDocumentationClasses.TestClass": "AvaloniaDocumentation.TestDocumentationClasses.TestClass.yml",
+  "AvaloniaDocumentation.TestDocumentationClasses.TestClass.AddNumbers(System.Int32,System.Int32)": "AvaloniaDocumentation.TestDocumentationClasses.TestClass.yml",
+  "AvaloniaDocumentation.ViewModels": "AvaloniaDocumentation.ViewModels.yml",
+  "AvaloniaDocumentation.ViewModels.MainViewModel": "AvaloniaDocumentation.ViewModels.MainViewModel.yml",
+  "AvaloniaDocumentation.ViewModels.MainViewModel.Greeting": "AvaloniaDocumentation.ViewModels.MainViewModel.yml",
+  "AvaloniaDocumentation.ViewModels.ViewModelBase": "AvaloniaDocumentation.ViewModels.ViewModelBase.yml",
+  "AvaloniaDocumentation.Views": "AvaloniaDocumentation.Views.yml",
+  "AvaloniaDocumentation.Views.MainView": "AvaloniaDocumentation.Views.MainView.yml",
+  "AvaloniaDocumentation.Views.MainView.#ctor": "AvaloniaDocumentation.Views.MainView.yml",
+  "AvaloniaDocumentation.Views.MainView.InitializeComponent(System.Boolean)": "AvaloniaDocumentation.Views.MainView.yml",
+  "AvaloniaDocumentation.Views.MainWindow": "AvaloniaDocumentation.Views.MainWindow.yml",
+  "AvaloniaDocumentation.Views.MainWindow.#ctor": "AvaloniaDocumentation.Views.MainWindow.yml",
+  "AvaloniaDocumentation.Views.MainWindow.InitializeComponent(System.Boolean,System.Boolean)": "AvaloniaDocumentation.Views.MainWindow.yml"
+}

@@ -1,0 +1,44 @@
+### YamlMime:TableOfContent
+items:
+- uid: AvaloniaDocumentation
+  name: AvaloniaDocumentation
+  type: Namespace
+  items:
+  - uid: AvaloniaDocumentation.App
+    name: App
+    type: Class
+- uid: AvaloniaDocumentation.Desktop.TestDocumentationClasses1
+  name: AvaloniaDocumentation.Desktop.TestDocumentationClasses1
+  type: Namespace
+  items:
+  - uid: AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1
+    name: TestClass1
+    type: Class
+- uid: AvaloniaDocumentation.TestDocumentationClasses
+  name: AvaloniaDocumentation.TestDocumentationClasses
+  type: Namespace
+  items:
+  - uid: AvaloniaDocumentation.TestDocumentationClasses.TestClass
+    name: TestClass
+    type: Class
+- uid: AvaloniaDocumentation.ViewModels
+  name: AvaloniaDocumentation.ViewModels
+  type: Namespace
+  items:
+  - uid: AvaloniaDocumentation.ViewModels.MainViewModel
+    name: MainViewModel
+    type: Class
+  - uid: AvaloniaDocumentation.ViewModels.ViewModelBase
+    name: ViewModelBase
+    type: Class
+- uid: AvaloniaDocumentation.Views
+  name: AvaloniaDocumentation.Views
+  type: Namespace
+  items:
+  - uid: AvaloniaDocumentation.Views.MainView
+    name: MainView
+    type: Class
+  - uid: AvaloniaDocumentation.Views.MainWindow
+    name: MainWindow
+    type: Class
+memberLayout: SamePage

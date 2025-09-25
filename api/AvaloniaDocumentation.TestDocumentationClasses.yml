@@ -1,0 +1,23 @@
+### YamlMime:ManagedReference
+items:
+- uid: AvaloniaDocumentation.TestDocumentationClasses
+  commentId: N:AvaloniaDocumentation.TestDocumentationClasses
+  id: AvaloniaDocumentation.TestDocumentationClasses
+  children:
+  - AvaloniaDocumentation.TestDocumentationClasses.TestClass
+  langs:
+  - csharp
+  - vb
+  name: AvaloniaDocumentation.TestDocumentationClasses
+  nameWithType: AvaloniaDocumentation.TestDocumentationClasses
+  fullName: AvaloniaDocumentation.TestDocumentationClasses
+  type: Namespace
+  assemblies:
+  - AvaloniaDocumentation
+references:
+- uid: AvaloniaDocumentation.TestDocumentationClasses.TestClass
+  commentId: T:AvaloniaDocumentation.TestDocumentationClasses.TestClass
+  href: AvaloniaDocumentation.TestDocumentationClasses.TestClass.html
+  name: TestClass
+  nameWithType: TestClass
+  fullName: AvaloniaDocumentation.TestDocumentationClasses.TestClass

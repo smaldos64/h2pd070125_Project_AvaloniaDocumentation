@@ -1,0 +1,256 @@
+{
+  "source_base_path": "C:/Lars/h2pd070125/Projekt/VisualStudio/AvaloniaDocumentation",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/AvaloniaDocumentation.App.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/AvaloniaDocumentation.App.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "AvaloniaDocumentation.App",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1",
+      "Summary": "<p sourcefile=\"api/AvaloniaDocumentation.Desktop.TestDocumentationClasses1.TestClass1.yml\" sourcestartlinenumber=\"1\">Klasse til at teste Avalonia dokumentation i AvaloniaDocumentation.Desktop projektet.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/AvaloniaDocumentation.Desktop.TestDocumentationClasses1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/AvaloniaDocumentation.Desktop.TestDocumentationClasses1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "AvaloniaDocumentation.Desktop.TestDocumentationClasses1",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/AvaloniaDocumentation.TestDocumentationClasses.TestClass.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/AvaloniaDocumentation.TestDocumentationClasses.TestClass.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "AvaloniaDocumentation.TestDocumentationClasses.TestClass",
+      "Summary": "<p sourcefile=\"api/AvaloniaDocumentation.TestDocumentationClasses.TestClass.yml\" sourcestartlinenumber=\"1\">Klasse til at teste Avalonia dokumentation i AvaloniaDocumentation projektet.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/AvaloniaDocumentation.TestDocumentationClasses.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/AvaloniaDocumentation.TestDocumentationClasses.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "AvaloniaDocumentation.TestDocumentationClasses",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/AvaloniaDocumentation.ViewModels.MainViewModel.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/AvaloniaDocumentation.ViewModels.MainViewModel.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "AvaloniaDocumentation.ViewModels.MainViewModel",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/AvaloniaDocumentation.ViewModels.ViewModelBase.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/AvaloniaDocumentation.ViewModels.ViewModelBase.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "AvaloniaDocumentation.ViewModels.ViewModelBase",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/AvaloniaDocumentation.ViewModels.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/AvaloniaDocumentation.ViewModels.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "AvaloniaDocumentation.ViewModels",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/AvaloniaDocumentation.Views.MainView.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/AvaloniaDocumentation.Views.MainView.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "AvaloniaDocumentation.Views.MainView",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/AvaloniaDocumentation.Views.MainWindow.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/AvaloniaDocumentation.Views.MainWindow.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "AvaloniaDocumentation.Views.MainWindow",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/AvaloniaDocumentation.Views.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/AvaloniaDocumentation.Views.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "AvaloniaDocumentation.Views",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/AvaloniaDocumentation.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/AvaloniaDocumentation.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "AvaloniaDocumentation",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
