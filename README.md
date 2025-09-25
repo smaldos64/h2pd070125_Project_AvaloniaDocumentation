@@ -1,1 +1,1 @@
-# AvaloniaDocumentation
+Dette Repository indeholder et simpelt dummy Avalonia Projekt. Formålet med Reposoriet er ikke at demonstrere kode på nogen måde. I stedet for er formålet, at vise hvordan man laver dokumentation for kode i et Avalonia Projekt ved brug af værktøjet docfx.
